@@ -34,7 +34,7 @@ El WRT300N es un enrutador de banda ancha Wireless-N que utiliza la tecnología 
 
 Para resolver la problemática en cuestión se llevaron a cabo una serie de pasos para lograr una satisfactoria conexión para la familia Pérez.  
 
- 1. Agregar los dispositivos al espacio de trabajo 
+###  1. Agregar los dispositivos al espacio de trabajo 
 
   1.1. Se agregaron un PC, un portátil, un Smartphone para que fuesen estos los dispositivos en los cuales serán utilizados para acceder a la página. 
 
@@ -48,7 +48,7 @@ La computadora portátil requiere una la tarjeta de internet default de tipo ina
 
 FOTOOOOOOOOO
 
-2. Configuración el servidor 
+### 2. Configuración el servidor 
 
 2.1. En la pestaña de configuración del servidor se asignador los datos para Gateway y Dns server. 
 
@@ -60,7 +60,7 @@ FOTOOOOOO
 
 FOTOOOO
 
-3. Configuración de la nube 
+### 3. Configuración de la nube 
 
 3.1. En configuración, en la pestaña de ETHERNET* es seleccionada la opción de cable, ya que es la red de proveedor utilizada. 
 
@@ -68,7 +68,7 @@ FOTOOOO
 
 FOTOOOOO
 
-4. Configuración del Router 
+### 4. Configuración del Router 
 
  4.1. En la pestaña de GUI, se configuró la red y se hizo un ultimo ajuste del DHCP. 
 
@@ -76,7 +76,7 @@ FOTOOOOO
 
 FOTOOOOOOO
 
-5. Revisar conexiones 
+### 5. Revisar conexiones 
 
 5.1. Fueron revisadas todos los dispositivos con sus IP correspondiente para asegurarnos del correcto funcionamiento de cada parte de la práctica. 
 
