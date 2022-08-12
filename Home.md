@@ -34,9 +34,9 @@ El WRT300N es un enrutador de banda ancha Wireless-N que utiliza la tecnología 
 
 Para resolver la problemática en cuestión se llevaron a cabo una serie de pasos para lograr una satisfactoria conexión para la familia Pérez.  
 
-1. Agregar los dispositivos al espacio de trabajo 
+> 1.Agregar los dispositivos al espacio de trabajo 
 
-1.1. Se agregaron un PC, un portátil, un Smartphone para que fuesen estos los dispositivos en los cuales serán utilizados para acceder a la página. 
+> > 1.1. Se agregaron un PC, un portátil, un Smartphone para que fuesen estos los dispositivos en los cuales serán utilizados para acceder a la página. 
 
  
 
