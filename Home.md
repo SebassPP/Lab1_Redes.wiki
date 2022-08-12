@@ -36,7 +36,7 @@ Para resolver la problemática en cuestión se llevaron a cabo una serie de paso
 
 1. Agregar los dispositivos al espacio de trabajo 
 
-1.1.Se agregaron un PC, un portátil, un Smartphone para que fuesen estos los dispositivos en los cuales serán utilizados para acceder a la página. 
+1.1. Se agregaron un PC, un portátil, un Smartphone para que fuesen estos los dispositivos en los cuales serán utilizados para acceder a la página. 
 
  
 
