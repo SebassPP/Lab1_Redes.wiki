@@ -6,7 +6,6 @@ Juan Sebastián Pardo, Juan Manuel Parrado y Juanita Sarmiento
 
 ¿Cómo permitir que Jaimito Pérez y sus familiares puedan navegar por la página Web cisco.com, desde su casa, desde sus computadores personales y teléfonos celulares, utilizando una red y comunicación de datos? 
 
- 
 
 ## MARCO TEÓRICO 
 
@@ -46,19 +45,13 @@ Luego con el servidor se conectó al modem por medio de un cable coaxial.
 
 La computadora portátil requiere una la tarjeta de internet default de tipo inalámbrica, por esta razón se remplaza la tarjeta que viene por default de tipo alámbrica apagando el dispositivo, y se substituye con la referencia WPC300N y se vuelve a encender.
 
-FOTOOOOOOOOO
-
 ### 2. Configuración el servidor 
 
 2.1. En la pestaña de configuración del servidor se asignador los datos para Gateway y Dns server. 
 
 2.2 Teniendo la configuración del paso anterior, en la pestaña de Services es posible generar el servicio de DHCP para asignar posteriormente direcciones IP en otros dispositivos
 
-FOTOOOOOO
-
 2.3 Además, en la misma sección de servicios se configuró la página Cisco.com en el DNS. 
-
-FOTOOOO
 
 ### 3. Configuración de la nube 
 
@@ -66,15 +59,11 @@ FOTOOOO
 
 3.2. En la pestaña de cable, se agrega la configuración desde el puerto *** hasta el puerto ***. 
 
-FOTOOOOO
-
 ### 4. Configuración del Router 
 
  4.1. En la pestaña de GUI, se configuró la red y se hizo un ultimo ajuste del DHCP. 
 
 4.2. La subpestaña de Basic Wireless Settings fue configurada de la siguiente manera: 
-
-FOTOOOOOOO
 
 ### 5. Revisar conexiones 
 
