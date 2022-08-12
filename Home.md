@@ -85,3 +85,6 @@ El resultado final visible en cada dispositivo fue:
 (3). Conceptos sobre el sistema de nombres de dominio (DNS). IBM. 2021. 
 
 (4). Villete,L. (2020). What is the default gateway in the network? 
+
+## VIDEO EXPLICATIVO
+https://unisabanaedu-my.sharepoint.com/:v:/g/personal/juanitasarco_unisabana_edu_co/EYpl_GxVrVFPnE5mgGaVQB4BGES7YXceSZc26BwNUOO_xQ
